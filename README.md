@@ -1,38 +1,59 @@
-# 🐗 Hoglin Truck
+# Hoglin Truck
 
-A Minecraft-inspired vehicle concept designed and modelled in Blender, with a custom Hoglin theme and a low-poly visual style.
+<div align="center">
 
-## Preview
+![Hoglin Truck — Blender vehicle concept](renders/front_view.png)
 
-![Front View](renders/front_view.png)
+**A Minecraft-inspired, Hoglin-themed low-poly vehicle concept.**
 
-## Project Highlights
+Modelled in Blender as an independent 3D art project.
 
-- Original Hoglin-inspired vehicle concept.
-- Custom blocky, low-poly design.
-- Modelled in Blender.
-- Front, side, and rear presentation renders included.
+</div>
 
-## Gallery
+---
 
-| Side View | Rear View |
+## Project overview
+
+Hoglin Truck explores a blocky vehicle design using the visual language of Minecraft. The project includes the Blender source file and three presentation renders.
+
+## Visual gallery
+
+| Front view | Side view |
 | --- | --- |
-| ![Side View](renders/side_view.png) | ![Rear View](renders/rear_view.png) |
+| ![Front view](renders/front_view.png) | ![Side view](renders/side_view.png) |
+
+| Rear view |
+| --- |
+| ![Rear view](renders/rear_view.png) |
+
+## Project files
+
+- **[Blender source file](hoglintruck.blend)** — editable project file.
+- **[Front render](renders/front_view.png)**
+- **[Side render](renders/side_view.png)**
+- **[Rear render](renders/rear_view.png)**
 
 ## Software
 
 - **Blender:** 4.x
 
-## About This Project
+## Design notes
 
-Hoglin Truck is a standalone 3D modelling project exploring a stylised vehicle design inspired by Minecraft's visual language. It is an independent fan-inspired creation and is not an official Minecraft product.
+- Original Hoglin-inspired vehicle concept.
+- Stylised, block-based low-poly design.
+- Presented through front, side, and rear renders.
+- Created as a standalone modelling exercise.
 
-## Credits
+## Credits and disclaimer
 
-**Created by RAVAN**
+**Created by RAVAN.**
+
+This is an independent fan-inspired creation. It is not an official Minecraft product and is not affiliated with or endorsed by Mojang or Microsoft.
 
 ---
 
 <div align="center">
-  <sub>3D ART · BLENDER · CREATIVE DEVELOPMENT</sub>
+
+**RAVAN** · 3D ART / BLENDER / CREATIVE DEVELOPMENT
+
 </div>
