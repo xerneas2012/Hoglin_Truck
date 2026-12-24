@@ -1,28 +1,38 @@
 # 🐗 Hoglin Truck
 
-A Minecraft-inspired vehicle designed and modeled in Blender.
+A Minecraft-inspired vehicle concept designed and modelled in Blender, with a custom Hoglin theme and a low-poly visual style.
 
 ## Preview
 
 ![Front View](renders/front_view.png)
 
-## Features
+## Project Highlights
 
-- Custom Hoglin-themed design
-- Created in Blender
-- Game-ready low-poly style
-- Original concept
+- Original Hoglin-inspired vehicle concept.
+- Custom blocky, low-poly design.
+- Modelled in Blender.
+- Front, side, and rear presentation renders included.
 
 ## Gallery
 
-![Side View](renders/side_view.png)
+| Side View | Rear View |
+| --- | --- |
+| ![Side View](renders/side_view.png) | ![Rear View](renders/rear_view.png) |
 
-![Rear View](renders/rear_view.png)
+## Software
 
-## Software Used
+- **Blender:** 4.x
 
-- Blender 4.x
+## About This Project
 
-## Author
+Hoglin Truck is a standalone 3D modelling project exploring a stylised vehicle design inspired by Minecraft's visual language. It is an independent fan-inspired creation and is not an official Minecraft product.
 
-RAVAN
+## Credits
+
+**Created by RAVAN**
+
+---
+
+<div align="center">
+  <sub>3D ART · BLENDER · CREATIVE DEVELOPMENT</sub>
+</div>
