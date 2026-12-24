@@ -25,4 +25,4 @@ A Minecraft-inspired vehicle designed and modeled in Blender.
 
 ## Author
 
-Naitik Navnit
+RAVAN
