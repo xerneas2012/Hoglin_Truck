@@ -57,3 +57,7 @@ This is an independent fan-inspired creation. It is not an official Minecraft pr
 **RAVAN** · 3D ART / BLENDER / CREATIVE DEVELOPMENT
 
 </div>
+
+## Source review and handoff
+
+The editable scene is `hoglintruck.blend`. The repository also includes front, side, and rear presentation renders. For a repeatable review and handoff process, see the [Blender source handoff guide](docs/MODEL_HANDOFF.md). The guide separates the files currently present from technical checks that still need to be completed.
